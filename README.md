@@ -94,3 +94,5 @@ Output will be saved in ...
 - Use [VSCode](https://code.visualstudio.com/) or a similarly powerful IDE
 - Use [Copilot for free](https://dev.to/twizelissa/how-to-enable-github-copilot-for-free-as-student-4kal)
 - Sign up for [GitHub Education](https://education.github.com/) 
+
+Edited by Dahyeon Choi for Resource Usage assignment.
