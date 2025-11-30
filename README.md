@@ -1,19 +1,17 @@
-# SFU CMPT 340 Project Template -- Replace with project title
-By Gurjevan Bhatti, Dahyeon Choi, Hector Onato, Shahar Bano, Vidhi Aggarwal
-This repository is a template for your CMPT 340 course project.
-Replace the title with your project title, and **add a snappy acronym that people remember (mnemonic)**.
+# **SPEAR**: Seizure Prediction via EEG Analysis and Recognition
+By Vidhi Aggarwal, Shahar Bano, Gurjevan Bhatti, Dahyeon Choi, Hector Onatowal
 
-Add a 1-2 line summary of your project here.
+
 
 ## Important Links
 
-| [Timesheet](https://google.com) | [Slack channel](https://google.com) | [Project report](https://google.com) |
+| [Timesheet](https://1sfu-my.sharepoint.com/:x:/r/personal/hamarneh_sfu_ca/Documents/TEACHING/CMPT340_FALL2025/FOR_STUDENTS/Project%20Time%20Sheets/Group_13_Timesheet.xlsx?d=wbe96e364145344d5bdd07dba26d897e5&csf=1&web=1&e=teabaX) | [Slack channel](https://cmpt340fall2025.slack.com/archives/C09EQ098KJT) | [Project report](https://www.overleaf.com/project/68c64686c2c0fddcb7d987c7) |
 |-----------|---------------|-------------------------|
 
 
-- Timesheet: Link your timesheet (pinned in your project's Slack channel) where you track per student the time and tasks completed/participated for this project/
-- Slack channel: Link your private Slack project channel.
-- Project report: Link your Overleaf project report document.
+- Timesheet: (https://1sfu-my.sharepoint.com/:x:/r/personal/hamarneh_sfu_ca/Documents/TEACHING/CMPT340_FALL2025/FOR_STUDENTS/Project%20Time%20Sheets/Group_13_Timesheet.xlsx?d=wbe96e364145344d5bdd07dba26d897e5&csf=1&web=1&e=teabaX)
+- Slack channel: (https://cmpt340fall2025.slack.com/archives/C09EQ098KJT)
+- Project report: (https://www.overleaf.com/project/68c64686c2c0fddcb7d987c7)
 
 
 ## Video/demo/GIF
